@@ -1,0 +1,1092 @@
+	
+
+
+
+	<title></title>
+	<meta content="summary_large_image" name="twitter:card">
+	<meta content="website" property="og:type">
+	<meta content="" property="og:description">
+	<meta content="https://viad89w2wm.preview-postedstuff.com/V2-S1rD-RYmJ-HMK9-cdw9/" property="og:url">
+	<meta content="https://unitehs.com/media/wysiwyg/ebay/8991051_large.jpg" property="og:image">
+	<meta content="" property="og:title">
+	<meta content="" name="description">
+	<meta charset="utf-8">	
+	<meta content="width=device-width" name="viewport">
+	<link href="https://fonts.googleapis.com/css?family=Noto+Serif" rel="stylesheet" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inter&amp;family=Work+Sans:wght@700&amp;display=swap" rel="stylesheet" type="text/css">
+	<style>
+		.homeaudiolv-row,
+		.homeaudiolv-row-content {
+			position: relative
+		}
+
+		.homeaudiolv-row-1 {
+			background-repeat: no-repeat
+		}
+
+		.homeaudiolv-row-12 .homeaudiolv-col-1,
+		.homeaudiolv-row-14 .homeaudiolv-col-1,
+		.homeaudiolv-row-15 .homeaudiolv-col-1,
+		.homeaudiolv-row-16 .homeaudiolv-col-1,
+		.homeaudiolv-row-18 .homeaudiolv-col-1,
+		.homeaudiolv-row-19 .homeaudiolv-col-1,
+		.homeaudiolv-row-2 .homeaudiolv-col-1,
+		.homeaudiolv-row-3 .homeaudiolv-col-1,
+		.homeaudiolv-row-4 .homeaudiolv-col-1,
+		.homeaudiolv-row-5 .homeaudiolv-col-1,
+		.homeaudiolv-row-6 .homeaudiolv-col-1,
+		.homeaudiolv-row-7 .homeaudiolv-col-1,
+		.homeaudiolv-row-9 .homeaudiolv-col-1 {
+			border-bottom: 0 solid #4f5aba;
+			border-left: 0 solid #4f5aba;
+			border-right: 0px solid #4f5aba;
+			border-top: 0 solid #4f5aba
+		}
+
+		body {
+			background-color: #fff;
+			color: #000;
+			font-family: Inter, sans-serif
+		}
+
+		.homeaudiolv-row-1 .homeaudiolv-col-2 .homeaudiolv-block-2 a,
+		.homeaudiolv-row-17 .homeaudiolv-col-2 .homeaudiolv-block-2 a,
+		a {
+			color: #4f5aba
+		}
+
+		* {
+			box-sizing: border-box
+		}
+
+		body,
+		h1,
+		h2,
+		h3,
+		p {
+			margin: 0
+		}
+
+		.homeaudiolv-row-content {
+			max-width: 1440px;
+			margin: 0 auto;
+			display: flex
+		}
+
+		.homeaudiolv-row-content.reverse,
+		.homeaudiolv-row-content.reverse .homeaudiolv-col {
+			-moz-transform: scale(1, -1);
+			-webkit-transform: scale(1, -1);
+			-o-transform: scale(1, -1);
+			-ms-transform: scale(1, -1);
+			transform: scale(1, -1)
+		}
+
+		.homeaudiolv-row-content .homeaudiolv-col-w2 {
+			flex-basis: 17%
+		}
+
+		.homeaudiolv-row-content .homeaudiolv-col-w3 {
+			flex-basis: 25%
+		}
+
+		.homeaudiolv-row-content .homeaudiolv-col-w4 {
+			flex-basis: 33%
+		}
+
+		.homeaudiolv-row-content .homeaudiolv-col-w6 {
+			flex-basis: 50%
+		}
+
+		.homeaudiolv-row-content .homeaudiolv-col-w9 {
+			flex-basis: 75%
+		}
+
+		.homeaudiolv-row-content .homeaudiolv-col-w12 {
+			flex-basis: 100%
+		}
+
+		.homeaudiolv-icon .homeaudiolv-icon-label-right a {
+			text-decoration: none
+		}
+
+		.homeaudiolv-divider,
+		.homeaudiolv-image {
+			overflow: auto
+		}
+
+		.homeaudiolv-divider .center,
+		.homeaudiolv-image .homeaudiolv-center {
+			margin: 0 auto
+		}
+
+		.homeaudiolv-row-11 .homeaudiolv-col-6 .homeaudiolv-block-1,
+		.homeaudiolv-row-17 .homeaudiolv-col-1 .homeaudiolv-block-1,
+		.homeaudiolv-row-8 .homeaudiolv-col-2 .homeaudiolv-block-1 {
+			width: 100%
+		}
+
+		.homeaudiolv-icon {
+			display: inline-block;
+			vertical-align: middle
+		}
+
+		.homeaudiolv-icon .homeaudiolv-content {
+			display: flex;
+			align-items: center
+		}
+
+		.homeaudiolv-image img {
+			display: block;
+			width: 100%
+		}
+
+		.homeaudiolv-paragraph,
+		.homeaudiolv-text {
+			overflow-wrap: anywhere
+		}
+
+		.homeaudiolv-row-1 {
+			background-color: #4f5aba
+		}
+
+		.homeaudiolv-row-1 .homeaudiolv-row-content {
+			background-image: url('https://unitehs.com/media/wysiwyg/ebay/Header-bg.png');
+			background-repeat: repeat;
+			border-radius: 0;
+			color: #000
+		}
+
+		.homeaudiolv-row-1 .homeaudiolv-col-1 {
+			padding: 60px 20px;
+			display: flex;
+			flex-direction: column;
+			justify-content: center
+		}
+
+		.homeaudiolv-row-1 .homeaudiolv-col-1 .homeaudiolv-block-1 {
+			padding-bottom: 20px;
+			padding-top: 20px;
+			width: 100%
+		}
+
+		.homeaudiolv-row-1 .homeaudiolv-col-2 {
+			padding-left: 20px;
+			padding-right: 20px;
+			display: flex;
+			flex-direction: column;
+			justify-content: center
+		}
+
+		.homeaudiolv-row-1 .homeaudiolv-col-2 .homeaudiolv-block-1 {
+			padding-bottom: 5px;
+			padding-top: 10px;
+			text-align: center;
+			width: 100%
+		}
+
+		.homeaudiolv-row-1 .homeaudiolv-col-2 .homeaudiolv-block-2 {
+			padding-bottom: 10px;
+			padding-top: 5px
+		}
+
+		.homeaudiolv-row-15,
+		.homeaudiolv-row-2 {
+			background-image: url('https://unitehs.com/media/wysiwyg/ebay/bg-pattern-light.png');
+			background-repeat: repeat;
+			background-size: auto
+		}
+
+		.homeaudiolv-row-12 .homeaudiolv-row-content,
+		.homeaudiolv-row-15 .homeaudiolv-row-content,
+		.homeaudiolv-row-16 .homeaudiolv-row-content,
+		.homeaudiolv-row-19 .homeaudiolv-row-content,
+		.homeaudiolv-row-2 .homeaudiolv-row-content,
+		.homeaudiolv-row-3 .homeaudiolv-row-content,
+		.homeaudiolv-row-4 .homeaudiolv-row-content,
+		.homeaudiolv-row-5 .homeaudiolv-row-content,
+		.homeaudiolv-row-6 .homeaudiolv-row-content,
+		.homeaudiolv-row-7 .homeaudiolv-row-content,
+		.homeaudiolv-row-9 .homeaudiolv-row-content {
+			background-repeat: no-repeat;
+			background-size: auto;
+			color: #000
+		}
+
+		.homeaudiolv-row-15 .homeaudiolv-col-1,
+		.homeaudiolv-row-18 .homeaudiolv-col-1,
+		.homeaudiolv-row-2 .homeaudiolv-col-1,
+		.homeaudiolv-row-3 .homeaudiolv-col-1,
+		.homeaudiolv-row-9 .homeaudiolv-col-1 {
+			padding-left: 25px;
+			padding-right: 25px
+		}
+
+		.homeaudiolv-row-12,
+		.homeaudiolv-row-14,
+		.homeaudiolv-row-16,
+		.homeaudiolv-row-18,
+		.homeaudiolv-row-3,
+		.homeaudiolv-row-7,
+		.homeaudiolv-row-9 {
+			background-repeat: no-repeat;
+			background-size: auto
+		}
+
+		.homeaudiolv-row-3 .homeaudiolv-col-1 .homeaudiolv-block-1 {
+			padding-bottom: 10px;
+			padding-top: 40px;
+			text-align: center;
+			width: 100%
+		}
+
+		.homeaudiolv-row-12 .homeaudiolv-col-1 .homeaudiolv-block-1,
+		.homeaudiolv-row-14 .homeaudiolv-col-1 .homeaudiolv-block-1,
+		.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-2,
+		.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-5,
+		.homeaudiolv-row-16 .homeaudiolv-col-1 .homeaudiolv-block-2,
+		.homeaudiolv-row-3 .homeaudiolv-col-1 .homeaudiolv-block-2,
+		.homeaudiolv-row-7 .homeaudiolv-col-1 .homeaudiolv-block-1,
+		.homeaudiolv-row-9 .homeaudiolv-col-1 .homeaudiolv-block-1 {
+			padding-bottom: 30px;
+			padding-top: 30px
+		}
+
+		.homeaudiolv-row-4,
+		.homeaudiolv-row-5,
+		.homeaudiolv-row-6 {
+			background-color: #fff;
+			background-repeat: no-repeat;
+			background-size: auto
+		}
+
+		.homeaudiolv-row-4 .homeaudiolv-col-1,
+		.homeaudiolv-row-5 .homeaudiolv-col-1,
+		.homeaudiolv-row-6 .homeaudiolv-col-1 {
+			padding: 25px
+		}
+
+		.homeaudiolv-row-19 .homeaudiolv-col-1 .homeaudiolv-block-1,
+		.homeaudiolv-row-19 .homeaudiolv-col-1 .homeaudiolv-block-2,
+		.homeaudiolv-row-4 .homeaudiolv-col-1 .homeaudiolv-block-1,
+		.homeaudiolv-row-5 .homeaudiolv-col-1 .homeaudiolv-block-1,
+		.homeaudiolv-row-6 .homeaudiolv-col-1 .homeaudiolv-block-1 {
+			text-align: center;
+			width: 100%
+		}
+
+		.homeaudiolv-row-4 .homeaudiolv-col-2,
+		.homeaudiolv-row-5 .homeaudiolv-col-2,
+		.homeaudiolv-row-6 .homeaudiolv-col-2 {
+			padding: 25px
+		}
+
+		.homeaudiolv-row-10 .homeaudiolv-col-1 .homeaudiolv-block-1,
+		.homeaudiolv-row-10 .homeaudiolv-col-1 .homeaudiolv-block-2,
+		.homeaudiolv-row-10 .homeaudiolv-col-2 .homeaudiolv-block-1,
+		.homeaudiolv-row-10 .homeaudiolv-col-2 .homeaudiolv-block-2,
+		.homeaudiolv-row-10 .homeaudiolv-col-3 .homeaudiolv-block-1,
+		.homeaudiolv-row-10 .homeaudiolv-col-3 .homeaudiolv-block-2,
+		.homeaudiolv-row-10 .homeaudiolv-col-4 .homeaudiolv-block-1,
+		.homeaudiolv-row-10 .homeaudiolv-col-4 .homeaudiolv-block-2,
+		.homeaudiolv-row-10 .homeaudiolv-col-5 .homeaudiolv-block-2,
+		.homeaudiolv-row-10 .homeaudiolv-col-5 .homeaudiolv-block-3,
+		.homeaudiolv-row-10 .homeaudiolv-col-6 .homeaudiolv-block-2,
+		.homeaudiolv-row-10 .homeaudiolv-col-6 .homeaudiolv-block-3,
+		.homeaudiolv-row-11 .homeaudiolv-col-1 .homeaudiolv-block-1,
+		.homeaudiolv-row-11 .homeaudiolv-col-1 .homeaudiolv-block-2,
+		.homeaudiolv-row-11 .homeaudiolv-col-2 .homeaudiolv-block-1,
+		.homeaudiolv-row-11 .homeaudiolv-col-2 .homeaudiolv-block-2,
+		.homeaudiolv-row-11 .homeaudiolv-col-3 .homeaudiolv-block-1,
+		.homeaudiolv-row-11 .homeaudiolv-col-3 .homeaudiolv-block-2,
+		.homeaudiolv-row-11 .homeaudiolv-col-4 .homeaudiolv-block-1,
+		.homeaudiolv-row-11 .homeaudiolv-col-4 .homeaudiolv-block-2,
+		.homeaudiolv-row-11 .homeaudiolv-col-5 .homeaudiolv-block-2,
+		.homeaudiolv-row-11 .homeaudiolv-col-5 .homeaudiolv-block-3,
+		.homeaudiolv-row-13 .homeaudiolv-col-1 .homeaudiolv-block-1,
+		.homeaudiolv-row-13 .homeaudiolv-col-1 .homeaudiolv-block-2,
+		.homeaudiolv-row-13 .homeaudiolv-col-2 .homeaudiolv-block-1,
+		.homeaudiolv-row-13 .homeaudiolv-col-2 .homeaudiolv-block-2,
+		.homeaudiolv-row-13 .homeaudiolv-col-3 .homeaudiolv-block-1,
+		.homeaudiolv-row-13 .homeaudiolv-col-3 .homeaudiolv-block-2,
+		.homeaudiolv-row-13 .homeaudiolv-col-4 .homeaudiolv-block-1,
+		.homeaudiolv-row-13 .homeaudiolv-col-4 .homeaudiolv-block-2,
+		.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-1,
+		.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-4,
+		.homeaudiolv-row-16 .homeaudiolv-col-1 .homeaudiolv-block-1,
+		.homeaudiolv-row-19 .homeaudiolv-col-2 .homeaudiolv-block-3,
+		.homeaudiolv-row-19 .homeaudiolv-col-3 .homeaudiolv-block-3,
+		.homeaudiolv-row-4 .homeaudiolv-col-2 .homeaudiolv-block-1,
+		.homeaudiolv-row-5 .homeaudiolv-col-2 .homeaudiolv-block-1,
+		.homeaudiolv-row-6 .homeaudiolv-col-2 .homeaudiolv-block-1,
+		.homeaudiolv-row-8 .homeaudiolv-col-1 .homeaudiolv-block-2 {
+			padding: 10px
+		}
+
+		.homeaudiolv-row-10,
+		.homeaudiolv-row-11,
+		.homeaudiolv-row-13,
+		.homeaudiolv-row-17,
+		.homeaudiolv-row-20,
+		.homeaudiolv-row-8 {
+			background-repeat: no-repeat
+		}
+
+		.homeaudiolv-row-10 .homeaudiolv-row-content,
+		.homeaudiolv-row-11 .homeaudiolv-row-content,
+		.homeaudiolv-row-13 .homeaudiolv-row-content,
+		.homeaudiolv-row-17 .homeaudiolv-row-content,
+		.homeaudiolv-row-20 .homeaudiolv-row-content,
+		.homeaudiolv-row-8 .homeaudiolv-row-content {
+			background-repeat: no-repeat;
+			color: #000
+		}
+
+		.homeaudiolv-row-17 .homeaudiolv-col-1,
+		.homeaudiolv-row-8 .homeaudiolv-col-1 {
+			padding-right: 25px;
+			display: flex;
+			flex-direction: column;
+			justify-content: center
+		}
+
+		.homeaudiolv-row-8 .homeaudiolv-col-1 .homeaudiolv-block-1 {
+			padding-bottom: 25px;
+			padding-right: 20px;
+			padding-top: 25px;
+			text-align: center;
+			width: 100%
+		}
+
+		.homeaudiolv-row-17 .homeaudiolv-col-2,
+		.homeaudiolv-row-8 .homeaudiolv-col-2 {
+			padding: 10px 25px;
+			display: flex;
+			flex-direction: column;
+			justify-content: center
+		}
+
+		.homeaudiolv-row-12 .homeaudiolv-col-1 .homeaudiolv-block-2,
+		.homeaudiolv-row-14 .homeaudiolv-col-1 .homeaudiolv-block-2,
+		.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-3,
+		.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-6,
+		.homeaudiolv-row-16 .homeaudiolv-col-1 .homeaudiolv-block-3,
+		.homeaudiolv-row-9 .homeaudiolv-col-1 .homeaudiolv-block-2 {
+			padding-bottom: 10px;
+			padding-top: 10px;
+			text-align: center;
+			width: 100%
+		}
+
+		.homeaudiolv-row-10 .homeaudiolv-col-1,
+		.homeaudiolv-row-11 .homeaudiolv-col-1,
+		.homeaudiolv-row-13 .homeaudiolv-col-1 {
+			background-color: #fff;
+			padding: 15px 25px 20px
+		}
+
+		.homeaudiolv-row-10 .homeaudiolv-col-2,
+		.homeaudiolv-row-11 .homeaudiolv-col-2,
+		.homeaudiolv-row-13 .homeaudiolv-col-2 {
+			background-color: #f9f9f9;
+			padding: 15px 25px 20px
+		}
+
+		.homeaudiolv-row-10 .homeaudiolv-col-3,
+		.homeaudiolv-row-11 .homeaudiolv-col-3,
+		.homeaudiolv-row-13 .homeaudiolv-col-3 {
+			background-color: #f3f3f3;
+			padding: 15px 25px 20px
+		}
+
+		.homeaudiolv-row-10 .homeaudiolv-col-4,
+		.homeaudiolv-row-11 .homeaudiolv-col-4,
+		.homeaudiolv-row-13 .homeaudiolv-col-4 {
+			background-color: #e9e9e9;
+			padding: 15px 25px
+		}
+
+		.homeaudiolv-row-10 .homeaudiolv-col-5,
+		.homeaudiolv-row-10 .homeaudiolv-col-6,
+		.homeaudiolv-row-11 .homeaudiolv-col-5,
+		.homeaudiolv-row-11 .homeaudiolv-col-6,
+		.homeaudiolv-row-20 .homeaudiolv-col-1 {
+			padding-bottom: 5px;
+			padding-top: 5px
+		}
+
+		.homeaudiolv-row-14 .homeaudiolv-row-content,
+		.homeaudiolv-row-18 .homeaudiolv-row-content {
+			background-repeat: no-repeat;
+			color: #000;
+			background-size: auto
+		}
+
+		.homeaudiolv-row-17 .homeaudiolv-col-2 .homeaudiolv-block-1 {
+			padding-bottom: 20px;
+			padding-right: 10px;
+			padding-top: 5px;
+			text-align: center;
+			width: 100%
+		}
+
+		.homeaudiolv-row-17 .homeaudiolv-col-2 .homeaudiolv-block-2 {
+			padding-bottom: 15px
+		}
+
+		.homeaudiolv-row-18 .homeaudiolv-col-1 .homeaudiolv-block-1 {
+			padding-bottom: 30px
+		}
+
+		.homeaudiolv-row-19 {
+			background-color: #efeef4;
+			background-repeat: no-repeat;
+			background-size: auto
+		}
+
+		.homeaudiolv-row-19 .homeaudiolv-col-1 {
+			padding: 15px 25px 25px
+		}
+
+		.homeaudiolv-row-19 .homeaudiolv-col-2,
+		.homeaudiolv-row-19 .homeaudiolv-col-3 {
+			background-color: #fff;
+			border-bottom: 15px solid #efeef4;
+			border-left: 15px solid #efeef4;
+			border-right: 15px solid #efeef4;
+			border-top: 15px solid #efeef4;
+			padding: 25px
+		}
+
+		.homeaudiolv-row-19 .homeaudiolv-col-2 .homeaudiolv-block-1,
+		.homeaudiolv-row-19 .homeaudiolv-col-3 .homeaudiolv-block-1 {
+			color: #4f5aba;
+			font-family: 'Noto Serif', Georgia, serif;
+			font-size: 18px;
+			letter-spacing: normal;
+			text-align: left
+		}
+
+		.homeaudiolv-row-19 .homeaudiolv-col-2 .homeaudiolv-block-2,
+		.homeaudiolv-row-19 .homeaudiolv-col-3 .homeaudiolv-block-2 {
+			padding-left: 10px;
+			padding-right: 10px;
+			padding-top: 10px
+		}
+
+		@media (max-width:1460px) {
+			.homeaudiolv-row-1 .homeaudiolv-col-1 {
+				padding: 30px 20px 0 !important
+			}
+
+			.homeaudiolv-row-1 .homeaudiolv-col-2 {
+				padding: 0 20px 30px !important
+			}
+
+			.homeaudiolv-row-4 .homeaudiolv-col-1 {
+				padding: 25px 20px 0 !important
+			}
+
+			.homeaudiolv-row-4 .homeaudiolv-col-2,
+			.homeaudiolv-row-5 .homeaudiolv-col-2,
+			.homeaudiolv-row-6 .homeaudiolv-col-2 {
+				padding: 0 20px 25px !important
+			}
+
+			.homeaudiolv-row-5 .homeaudiolv-col-1,
+			.homeaudiolv-row-6 .homeaudiolv-col-1,
+			.homeaudiolv-row-8 .homeaudiolv-col-2 {
+				padding: 10px 20px 0 !important
+			}
+
+			.homeaudiolv-row-8 .homeaudiolv-col-1 {
+				padding: 0 20px !important
+			}
+
+			.homeaudiolv-row-12 .homeaudiolv-col-1 {
+				padding: 0 25px 15px !important
+			}
+
+			.homeaudiolv-row-17 .homeaudiolv-col-1 {
+				padding: 0 !important
+			}
+
+			.homeaudiolv-row-17 .homeaudiolv-col-2 {
+				padding: 10px 25px 30px !important
+			}
+
+			.homeaudiolv-row-19 .homeaudiolv-col-1 {
+				padding: 0 25px 25px !important
+			}
+
+			.homeaudiolv-row-19 .homeaudiolv-col-2,
+			.homeaudiolv-row-19 .homeaudiolv-col-3 {
+				padding: 15px !important
+			}
+		}
+
+		.homeaudiolv-row-20 .homeaudiolv-col-1 .homeaudiolv-block-1 {
+			color: #9d9d9d;
+			font-family: inherit;
+			font-size: 15px;
+			padding-bottom: 5px;
+			padding-top: 5px;
+			text-align: center
+		}
+
+		.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-1,
+		.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-4,
+		.homeaudiolv-row-16 .homeaudiolv-col-1 .homeaudiolv-block-1,
+		.homeaudiolv-row-17 .homeaudiolv-col-2 .homeaudiolv-block-2,
+		.homeaudiolv-row-4 .homeaudiolv-col-2 .homeaudiolv-block-1,
+		.homeaudiolv-row-5 .homeaudiolv-col-2 .homeaudiolv-block-1,
+		.homeaudiolv-row-6 .homeaudiolv-col-2 .homeaudiolv-block-1,
+		.homeaudiolv-row-8 .homeaudiolv-col-1 .homeaudiolv-block-2 {
+			color: #393d47;
+			direction: ltr;
+			font-size: 16px;
+			font-weight: 400;
+			letter-spacing: 0;
+			line-height: 180%;
+			text-align: left
+		}
+
+		.homeaudiolv-row-10 .homeaudiolv-col-1 .homeaudiolv-block-2 a,
+		.homeaudiolv-row-10 .homeaudiolv-col-2 .homeaudiolv-block-2 a,
+		.homeaudiolv-row-10 .homeaudiolv-col-3 .homeaudiolv-block-2 a,
+		.homeaudiolv-row-10 .homeaudiolv-col-4 .homeaudiolv-block-2 a,
+		.homeaudiolv-row-10 .homeaudiolv-col-5 .homeaudiolv-block-3 a,
+		.homeaudiolv-row-10 .homeaudiolv-col-6 .homeaudiolv-block-3 a,
+		.homeaudiolv-row-11 .homeaudiolv-col-1 .homeaudiolv-block-2 a,
+		.homeaudiolv-row-11 .homeaudiolv-col-2 .homeaudiolv-block-2 a,
+		.homeaudiolv-row-11 .homeaudiolv-col-3 .homeaudiolv-block-2 a,
+		.homeaudiolv-row-11 .homeaudiolv-col-4 .homeaudiolv-block-2 a,
+		.homeaudiolv-row-11 .homeaudiolv-col-5 .homeaudiolv-block-3 a,
+		.homeaudiolv-row-13 .homeaudiolv-col-1 .homeaudiolv-block-2 a,
+		.homeaudiolv-row-13 .homeaudiolv-col-2 .homeaudiolv-block-2 a,
+		.homeaudiolv-row-13 .homeaudiolv-col-3 .homeaudiolv-block-2 a,
+		.homeaudiolv-row-13 .homeaudiolv-col-4 .homeaudiolv-block-2 a,
+		.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-1 a,
+		.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-4 a,
+		.homeaudiolv-row-16 .homeaudiolv-col-1 .homeaudiolv-block-1 a,
+		.homeaudiolv-row-19 .homeaudiolv-col-2 .homeaudiolv-block-2 a,
+		.homeaudiolv-row-19 .homeaudiolv-col-2 .homeaudiolv-block-3 a,
+		.homeaudiolv-row-19 .homeaudiolv-col-3 .homeaudiolv-block-2 a,
+		.homeaudiolv-row-19 .homeaudiolv-col-3 .homeaudiolv-block-3 a,
+		.homeaudiolv-row-4 .homeaudiolv-col-2 .homeaudiolv-block-1 a,
+		.homeaudiolv-row-5 .homeaudiolv-col-2 .homeaudiolv-block-1 a,
+		.homeaudiolv-row-6 .homeaudiolv-col-2 .homeaudiolv-block-1 a,
+		.homeaudiolv-row-8 .homeaudiolv-col-1 .homeaudiolv-block-2 a {
+			color: #8a3b8f
+		}
+
+		.homeaudiolv-row-10 .homeaudiolv-col-1 .homeaudiolv-block-2 p:not(:last-child),
+		.homeaudiolv-row-10 .homeaudiolv-col-2 .homeaudiolv-block-2 p:not(:last-child),
+		.homeaudiolv-row-10 .homeaudiolv-col-3 .homeaudiolv-block-2 p:not(:last-child),
+		.homeaudiolv-row-10 .homeaudiolv-col-4 .homeaudiolv-block-2 p:not(:last-child),
+		.homeaudiolv-row-10 .homeaudiolv-col-5 .homeaudiolv-block-3 p:not(:last-child),
+		.homeaudiolv-row-10 .homeaudiolv-col-6 .homeaudiolv-block-3 p:not(:last-child),
+		.homeaudiolv-row-11 .homeaudiolv-col-1 .homeaudiolv-block-2 p:not(:last-child),
+		.homeaudiolv-row-11 .homeaudiolv-col-2 .homeaudiolv-block-2 p:not(:last-child),
+		.homeaudiolv-row-11 .homeaudiolv-col-3 .homeaudiolv-block-2 p:not(:last-child),
+		.homeaudiolv-row-11 .homeaudiolv-col-4 .homeaudiolv-block-2 p:not(:last-child),
+		.homeaudiolv-row-11 .homeaudiolv-col-5 .homeaudiolv-block-3 p:not(:last-child),
+		.homeaudiolv-row-13 .homeaudiolv-col-1 .homeaudiolv-block-2 p:not(:last-child),
+		.homeaudiolv-row-13 .homeaudiolv-col-2 .homeaudiolv-block-2 p:not(:last-child),
+		.homeaudiolv-row-13 .homeaudiolv-col-3 .homeaudiolv-block-2 p:not(:last-child),
+		.homeaudiolv-row-13 .homeaudiolv-col-4 .homeaudiolv-block-2 p:not(:last-child),
+		.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-1 p:not(:last-child),
+		.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-4 p:not(:last-child),
+		.homeaudiolv-row-16 .homeaudiolv-col-1 .homeaudiolv-block-1 p:not(:last-child),
+		.homeaudiolv-row-19 .homeaudiolv-col-2 .homeaudiolv-block-2 p:not(:last-child),
+		.homeaudiolv-row-19 .homeaudiolv-col-2 .homeaudiolv-block-3 p:not(:last-child),
+		.homeaudiolv-row-19 .homeaudiolv-col-3 .homeaudiolv-block-2 p:not(:last-child),
+		.homeaudiolv-row-19 .homeaudiolv-col-3 .homeaudiolv-block-3 p:not(:last-child),
+		.homeaudiolv-row-4 .homeaudiolv-col-2 .homeaudiolv-block-1 p:not(:last-child),
+		.homeaudiolv-row-5 .homeaudiolv-col-2 .homeaudiolv-block-1 p:not(:last-child),
+		.homeaudiolv-row-6 .homeaudiolv-col-2 .homeaudiolv-block-1 p:not(:last-child),
+		.homeaudiolv-row-8 .homeaudiolv-col-1 .homeaudiolv-block-2 p:not(:last-child) {
+			margin-bottom: 16px
+		}
+
+		.homeaudiolv-row-1 .homeaudiolv-col-2 .homeaudiolv-block-2 {
+			color: #fff;
+			direction: ltr;
+			font-size: 18px;
+			font-weight: 400;
+			letter-spacing: 0;
+			line-height: 180%;
+			text-align: left
+		}
+
+		.homeaudiolv-row-1 .homeaudiolv-col-2 .homeaudiolv-block-2 p:not(:last-child) {
+			margin-bottom: 0
+		}
+
+		.homeaudiolv-row-10 .homeaudiolv-col-1 .homeaudiolv-block-2,
+		.homeaudiolv-row-10 .homeaudiolv-col-2 .homeaudiolv-block-2,
+		.homeaudiolv-row-10 .homeaudiolv-col-3 .homeaudiolv-block-2,
+		.homeaudiolv-row-10 .homeaudiolv-col-4 .homeaudiolv-block-2,
+		.homeaudiolv-row-10 .homeaudiolv-col-5 .homeaudiolv-block-3,
+		.homeaudiolv-row-10 .homeaudiolv-col-6 .homeaudiolv-block-3,
+		.homeaudiolv-row-11 .homeaudiolv-col-1 .homeaudiolv-block-2,
+		.homeaudiolv-row-11 .homeaudiolv-col-2 .homeaudiolv-block-2,
+		.homeaudiolv-row-11 .homeaudiolv-col-3 .homeaudiolv-block-2,
+		.homeaudiolv-row-11 .homeaudiolv-col-4 .homeaudiolv-block-2,
+		.homeaudiolv-row-11 .homeaudiolv-col-5 .homeaudiolv-block-3,
+		.homeaudiolv-row-13 .homeaudiolv-col-1 .homeaudiolv-block-2,
+		.homeaudiolv-row-13 .homeaudiolv-col-2 .homeaudiolv-block-2,
+		.homeaudiolv-row-13 .homeaudiolv-col-3 .homeaudiolv-block-2,
+		.homeaudiolv-row-13 .homeaudiolv-col-4 .homeaudiolv-block-2 {
+			color: #393d47;
+			direction: ltr;
+			font-size: 16px;
+			font-weight: 400;
+			letter-spacing: 0;
+			line-height: 180%;
+			text-align: center
+		}
+
+		.homeaudiolv-row-19 .homeaudiolv-col-2 .homeaudiolv-block-1 .homeaudiolv-icon-image,
+		.homeaudiolv-row-19 .homeaudiolv-col-3 .homeaudiolv-block-1 .homeaudiolv-icon-image {
+			padding: 5px 10px 5px 5px
+		}
+
+		.homeaudiolv-row-19 .homeaudiolv-col-2 .homeaudiolv-block-1 .homeaudiolv-icon:not(.homeaudiolv-icon-first) .homeaudiolv-content,
+		.homeaudiolv-row-19 .homeaudiolv-col-3 .homeaudiolv-block-1 .homeaudiolv-icon:not(.homeaudiolv-icon-first) .homeaudiolv-content,
+		.homeaudiolv-row-20 .homeaudiolv-col-1 .homeaudiolv-block-1 .homeaudiolv-icon:not(.homeaudiolv-icon-first) .homeaudiolv-content {
+			margin-left: 0
+		}
+
+		.homeaudiolv-row-19 .homeaudiolv-col-2 .homeaudiolv-block-1 .homeaudiolv-icon::not(.homeaudiolv-icon-last) .homeaudiolv-content {
+			margin-right: 0
+		}
+
+		.homeaudiolv-row-17 .homeaudiolv-col-2 .homeaudiolv-block-2 p:not(:last-child) {
+			margin-bottom: 20px
+		}
+
+		.homeaudiolv-row-19 .homeaudiolv-col-2 .homeaudiolv-block-2,
+		.homeaudiolv-row-19 .homeaudiolv-col-2 .homeaudiolv-block-3,
+		.homeaudiolv-row-19 .homeaudiolv-col-3 .homeaudiolv-block-2,
+		.homeaudiolv-row-19 .homeaudiolv-col-3 .homeaudiolv-block-3 {
+			color: #393d47;
+			direction: ltr;
+			font-size: 16px;
+			font-weight: 400;
+			letter-spacing: 0;
+			line-height: 150%;
+			text-align: left
+		}
+
+		.homeaudiolv-row-20 .homeaudiolv-col-1 .homeaudiolv-block-1 .homeaudiolv-icon-image {
+			padding: 5px 6px 5px 5px
+		}
+
+		.homeaudiolv-row-20 .homeaudiolv-col-1 .homeaudiolv-block-1 .homeaudiolv-icon::not(.homeaudiolv-icon-last) .homeaudiolv-content {
+			margin-right: 0
+		}
+
+		@media (max-width:768px) {
+			.homeaudiolv-mobile_hide {
+				display: none
+			}
+
+			.homeaudiolv-row-content:not(.no_stack) {
+				display: block
+			}
+
+			.homeaudiolv-row-17 .homeaudiolv-col-2 .homeaudiolv-block-1 h3,
+			.homeaudiolv-row-3 .homeaudiolv-col-1 .homeaudiolv-block-1 h2 {
+				font-size: 22px !important
+			}
+
+			.homeaudiolv-row-5 .homeaudiolv-col-1 .homeaudiolv-block-1,
+			.homeaudiolv-row-6 .homeaudiolv-col-1 .homeaudiolv-block-1 {
+				text-align: left !important
+			}
+
+			.homeaudiolv-row-4 .homeaudiolv-col-1 .homeaudiolv-block-1 h2,
+			.homeaudiolv-row-5 .homeaudiolv-col-1 .homeaudiolv-block-1 h2,
+			.homeaudiolv-row-6 .homeaudiolv-col-1 .homeaudiolv-block-1 h2 {
+				font-size: 22px !important;
+				text-align: left !important
+			}
+
+			.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-1,
+			.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-4,
+			.homeaudiolv-row-16 .homeaudiolv-col-1 .homeaudiolv-block-1,
+			.homeaudiolv-row-4 .homeaudiolv-col-2 .homeaudiolv-block-1,
+			.homeaudiolv-row-5 .homeaudiolv-col-2 .homeaudiolv-block-1,
+			.homeaudiolv-row-6 .homeaudiolv-col-2 .homeaudiolv-block-1,
+			.homeaudiolv-row-8 .homeaudiolv-col-1 .homeaudiolv-block-2 {
+				padding: 10px 0 !important
+			}
+
+			.homeaudiolv-row-4 .homeaudiolv-col-1 .homeaudiolv-block-1 {
+				padding: 0 !important;
+				text-align: left !important
+			}
+
+			.homeaudiolv-row-1 .homeaudiolv-col-2 .homeaudiolv-block-2 {
+				padding: 5px 0 0 !important
+			}
+
+			.homeaudiolv-row-1 .homeaudiolv-col-2 .homeaudiolv-block-1 h1 {
+				font-size: 30px !important
+			}
+
+			.homeaudiolv-row-1 .homeaudiolv-col-1 .homeaudiolv-block-1 {
+				padding: 0 0 20px !important
+			}
+
+			.homeaudiolv-row-1 .homeaudiolv-col-1 .homeaudiolv-block-1 img {
+				float: none !important;
+				margin: 0 auto !important
+			}
+
+			.homeaudiolv-row-8 .homeaudiolv-col-1 .homeaudiolv-block-1 {
+				padding: 20px 0 5px !important;
+				text-align: left !important
+			}
+
+			.homeaudiolv-row-16 .homeaudiolv-col-1 .homeaudiolv-block-3 h2,
+			.homeaudiolv-row-8 .homeaudiolv-col-1 .homeaudiolv-block-1 h3 {
+				font-size: 20px !important;
+				text-align: left !important
+			}
+
+			.homeaudiolv-row-12 .homeaudiolv-col-1 .homeaudiolv-block-2,
+			.homeaudiolv-row-14 .homeaudiolv-col-1 .homeaudiolv-block-2,
+			.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-3,
+			.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-6,
+			.homeaudiolv-row-19 .homeaudiolv-col-1 .homeaudiolv-block-2,
+			.homeaudiolv-row-9 .homeaudiolv-col-1 .homeaudiolv-block-2 {
+				text-align: center !important
+			}
+
+			.homeaudiolv-row-12 .homeaudiolv-col-1 .homeaudiolv-block-2 h2,
+			.homeaudiolv-row-14 .homeaudiolv-col-1 .homeaudiolv-block-2 h2,
+			.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-3 h2,
+			.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-6 h2,
+			.homeaudiolv-row-19 .homeaudiolv-col-1 .homeaudiolv-block-1 h2,
+			.homeaudiolv-row-19 .homeaudiolv-col-1 .homeaudiolv-block-2 h2,
+			.homeaudiolv-row-9 .homeaudiolv-col-1 .homeaudiolv-block-2 h2 {
+				font-size: 20px !important;
+				text-align: center !important
+			}
+
+			.homeaudiolv-row-14 .homeaudiolv-col-1 .homeaudiolv-block-1,
+			.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-2,
+			.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-5,
+			.homeaudiolv-row-16 .homeaudiolv-col-1 .homeaudiolv-block-2 {
+				padding: 30px 0 15px !important
+			}
+
+			.homeaudiolv-row-14 .homeaudiolv-col-1 .homeaudiolv-block-1 .homeaudiolv-separator,
+			.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-2 .homeaudiolv-separator,
+			.homeaudiolv-row-15 .homeaudiolv-col-1 .homeaudiolv-block-5 .homeaudiolv-separator,
+			.homeaudiolv-row-16 .homeaudiolv-col-1 .homeaudiolv-block-2 .homeaudiolv-separator {
+				margin: auto !important;
+				float: right !important
+			}
+
+			.homeaudiolv-row-19 .homeaudiolv-col-1 .homeaudiolv-block-1 {
+				padding: 5px 0 0 !important;
+				text-align: center !important
+			}
+
+			.homeaudiolv-row-16 .homeaudiolv-col-1 .homeaudiolv-block-3 {
+				padding: 30px 20px 10px !important;
+				text-align: left !important
+			}
+		}
+
+		.homeaudiolv-row-19 .homeaudiolv-col-3 .homeaudiolv-block-1 .homeaudiolv-icon::not(.homeaudiolv-icon-last) .homeaudiolv-content {
+			margin-right: 0
+		}
+	</style>
+
+
+
+	<div class="homeaudiolv-page-container">
+		<div class="homeaudiolv-row homeaudiolv-row-1">
+			<div class="homeaudiolv-row-content">
+				<div class="homeaudiolv-col homeaudiolv-col-1 homeaudiolv-col-w6">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-image"><img alt="UNITEHS-HOME-AUDIO-LATVIA" class="homeaudiolv-center homeaudiolv-fixedwidth" src="https://unitehs.com/media/wysiwyg/ebay/Hertz_Harley_Bag_ok.png" style="max-width:680px;"></div>
+				</div>
+				<div class="homeaudiolv-col homeaudiolv-col-2 homeaudiolv-col-w6">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-heading">
+						<h1 style="color:#ffffff;direction:ltr;font-family:'Noto Serif', Georgia, serif;font-size:60px;font-weight:700;letter-spacing:normal;line-height:120%;text-align:left;margin-top:0;margin-bottom:0;"><span class="tinyMce-placeholder">HERTZ HD14H</span></h1>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-2 homeaudiolv-paragraph">
+					  <p><strong>Includes Hd14 Lid Kit And Hbh14 Speaker Harness (speakers Not Included)</strong></p>
+					  <p><br>
+				      The Hertz <strong>HD14H</strong> Kit includes: <br>
+• <strong>HD14 Saddlebag Lid:</strong> Specifically designed to perfectly fit the saddlebags of your motorcycle, providing a dedicated space for mounting 6x9 inch Hertz speakers. <br>
+				      • <strong>HBH14 Speaker Harness: </strong>A plug &amp; play harness that simplifies installation, allowing you to easily connect the speakers to your existing audio system. <br>
+				      • <strong>Mounting Accessories</strong><strong>:</strong> Includes a cut-out template, 6x9 inch speaker mounts, speaker grilles, and mounting hardware.</p>
+						
+                  </div>
+				</div>
+			</div>
+		</div>
+		<div class="homeaudiolv-row homeaudiolv-row-2">
+			<div class="homeaudiolv-row-content">
+				<div class="homeaudiolv-col homeaudiolv-col-1 homeaudiolv-col-w12">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-spacer">
+						<div class="spacer" style="height:40px;"></div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="homeaudiolv-row homeaudiolv-row-3 homeaudiolv-mobile_hide">
+			<div class="homeaudiolv-row-content">
+				<div class="homeaudiolv-col homeaudiolv-col-1 homeaudiolv-col-w12">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-heading">
+						<h2 style="color:#4f5aba;direction:ltr;font-family:'Noto Serif', Georgia, serif;font-size:38px;font-weight:700;letter-spacing:normal;line-height:120%;text-align:left;margin-top:0;margin-bottom:0;"><span class="tinyMce-placeholder">Features</span> </h2>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-2 homeaudiolv-divider">
+						<div class="center homeaudiolv-separator" style="border-top:2px solid  #E3DFFB;width:100%;"></div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="homeaudiolv-row homeaudiolv-row-4">
+			<div class="homeaudiolv-row-content">
+				<div class="homeaudiolv-col homeaudiolv-col-1 homeaudiolv-col-w3">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-heading">
+						<h2 style="color:#4f5aba;direction:ltr;font-family:'Noto Serif', Georgia, serif;font-size:34px;font-weight:700;letter-spacing:normal;line-height:120%;text-align:left;margin-top:0;margin-bottom:0;"><span class="tinyMce-placeholder">Compatibility</span> </h2>
+					</div>
+				</div>
+				<div class="homeaudiolv-col homeaudiolv-col-2 homeaudiolv-col-w9">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-paragraph">
+						<p>Fits all 2014 through 2022 Street Glide, Road Glide (2015+ ), Road King, and Ultra models with non-speaker lids and hard saddlebags. Also fits all non-CVO 2023 models. Will not work with factory equipped electric lid locks.
+						</p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="homeaudiolv-row homeaudiolv-row-5">
+			<div class="homeaudiolv-row-content">
+				<div class="homeaudiolv-col homeaudiolv-col-1 homeaudiolv-col-w3">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-heading">
+						<h2 style="color:#4f5aba;direction:ltr;font-family:'Noto Serif', Georgia, serif;font-size:34px;font-weight:700;letter-spacing:normal;line-height:120%;text-align:left;margin-top:0;margin-bottom:0;">Ease of Installation</h2>
+					</div>
+				</div>
+				<div class="homeaudiolv-col homeaudiolv-col-2 homeaudiolv-col-w9">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-paragraph">
+						<p>Thanks to the HBH14 plug &amp; play harness, installation is quick and easy.<br>
+					  <br>
+					  </p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="homeaudiolv-row homeaudiolv-row-6">
+			<div class="homeaudiolv-row-content">
+				<div class="homeaudiolv-col homeaudiolv-col-1 homeaudiolv-col-w3">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-heading">
+						<h2 style="color:#4f5aba;direction:ltr;font-family:'Noto Serif', Georgia, serif;font-size:34px;font-weight:700;letter-spacing:normal;line-height:120%;text-align:left;margin-top:0;margin-bottom:0;">Robust Design</h2>
+					</div>
+				</div>
+				<div class="homeaudiolv-col homeaudiolv-col-2 homeaudiolv-col-w9">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-paragraph">
+						<p>Constructed with high-quality materials to ensure durability and resistance to weather conditions.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="homeaudiolv-row homeaudiolv-row-7">
+			<div class="homeaudiolv-row-content">
+				<div class="homeaudiolv-col homeaudiolv-col-1 homeaudiolv-col-w12">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-divider">
+						<div class="center homeaudiolv-separator" style="border-top:2px solid  #E3DFFB;width:100%;"></div>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<div class="homeaudiolv-row homeaudiolv-row-12">
+			<div class="homeaudiolv-row-content">
+				<div class="homeaudiolv-col homeaudiolv-col-1 homeaudiolv-col-w12">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-divider">
+						<div class="center homeaudiolv-separator" style="border-top:2px solid  #E3DFFB;width:100%;"></div>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-2 homeaudiolv-heading">
+						<h2 style="color:#201f42;direction:ltr;font-family:'Noto Serif', Georgia, serif;font-size:26px;font-weight:700;letter-spacing:normal;line-height:120%;text-align:left;margin-top:0;margin-bottom:0;"><span class="tinyMce-placeholder">Delivery&nbsp;</span> </h2>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="homeaudiolv-row homeaudiolv-row-13">
+			<div class="homeaudiolv-row-content">
+				<div class="homeaudiolv-col homeaudiolv-col-1 homeaudiolv-col-w3">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-text">
+						<div class="homeaudiolv-text-content" style="line-height: 150%; font-size: 12px; font-family: 'Noto Serif', Georgia, serif; color: #4f5aba;">
+							<p style="font-size: 16px; line-height: 24px; text-align: center;"><em style=""><strong style="">Economy Shipping</strong><strong style="">&nbsp;</strong></em></p>
+						</div>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-2 homeaudiolv-paragraph">
+						<p><em><strong>Regular post service with tracking option. Delivery time varies 2-3 European countries / 3 to 8 weeks outside Europa (incl. US)</strong></em></p>
+					</div>
+				</div>
+				<div class="homeaudiolv-col homeaudiolv-col-2 homeaudiolv-col-w3">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-text">
+						<div class="homeaudiolv-text-content" style="line-height: 150%; font-size: 12px; font-family: 'Noto Serif', Georgia, serif; color: #4f5aba;">
+							<p style="font-size: 16px; line-height: 24px; text-align: center;"><span style="font-size: 18px; line-height: 27px;"><strong style=""><em style="">Standard delivery</em></strong></span></p>
+						</div>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-2 homeaudiolv-paragraph">
+						<p><strong><em>Venipak </em></strong><em><strong>/ GLS</strong><strong>&nbsp;</strong><strong>delivery in Europe. Delivery time varies 3-8 working days, with tracking</strong></em></p>
+					</div>
+				</div>
+				<div class="homeaudiolv-col homeaudiolv-col-3 homeaudiolv-col-w3">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-text">
+						<div class="homeaudiolv-text-content" style="line-height: 150%; font-size: 12px; font-family: 'Noto Serif', Georgia, serif; color: #4f5aba;">
+							<p style="font-size: 16px; line-height: 24px; text-align: center;"><span style="font-size: 18px; line-height: 27px;"><strong style=""><em style="">Expedited delivery</em></strong></span></p>
+						</div>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-2 homeaudiolv-paragraph">
+						<p><em><strong>&nbsp;DHL express service. 1-4 working days worldwide, with tracking</strong></em></p>
+					</div>
+				</div>
+				<div class="homeaudiolv-col homeaudiolv-col-4 homeaudiolv-col-w3">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-text">
+						<div class="homeaudiolv-text-content" style="line-height: 150%; font-size: 12px; font-family: 'Noto Serif', Georgia, serif; color: #fe3435;">
+							<p style="font-size: 16px; line-height: 24px; text-align: center;"><span style="font-size: 18px; line-height: 27px;"><strong style="">! Dispatch !</strong></span></p>
+						</div>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-2 homeaudiolv-paragraph">
+						<p><em><strong>We dispatch all our products as fast as we can - usually next working day after payment receiving.&nbsp;</strong></em></p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="homeaudiolv-row homeaudiolv-row-14">
+			<div class="homeaudiolv-row-content">
+				<div class="homeaudiolv-col homeaudiolv-col-1 homeaudiolv-col-w12">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-divider">
+						<div class="center homeaudiolv-separator" style="border-top:2px solid  #E3DFFB;width:100%;"></div>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-2 homeaudiolv-heading">
+						<h2 style="color:#201f42;direction:ltr;font-family:'Noto Serif', Georgia, serif;font-size:26px;font-weight:700;letter-spacing:normal;line-height:120%;text-align:left;margin-top:0;margin-bottom:0;"><span class="tinyMce-placeholder">Import Duties&nbsp;</span> </h2>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="homeaudiolv-row homeaudiolv-row-15">
+			<div class="homeaudiolv-row-content">
+				<div class="homeaudiolv-col homeaudiolv-col-1 homeaudiolv-col-w12">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-paragraph">
+						<p>Import duties, taxes and charges are&nbsp;<strong>not included&nbsp;in the item price<br>Please check with your country's customs office to determine what these additional costs will be&nbsp;<em>prior to buying.<br></em></strong>These charges are normally collected by the delivering (courier service) company or when you pick the item up.</p>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-2 homeaudiolv-divider">
+						<div class="center homeaudiolv-separator" style="border-top:2px solid  #E3DFFB;width:100%;"></div>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-3 homeaudiolv-heading">
+						<h2 style="color:#201f42;direction:ltr;font-family:'Noto Serif', Georgia, serif;font-size:26px;font-weight:700;letter-spacing:normal;line-height:120%;text-align:left;margin-top:0;margin-bottom:0;"><span class="tinyMce-placeholder">Return&nbsp;</span> </h2>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-4 homeaudiolv-paragraph">
+						<p>If you've changed your mind or you expected something different you have 4 weeks (20 working days) to submit returning the item. Delivery fee for returning the item lies on you then. Packing and postage fees are non-refundable!<br>To avoid this situation please double check the items description and contact us if necessary.&nbsp;</p>
+						<p>Item should be the same set and packing as you receive it and without hard usage marks(condition good to&nbsp;<em>sell as a new</em>) like scratches from screws or cut wires.</p>
+						<p>To avoid this situation please double check the items description and contact us if necessary.&nbsp;</p>
+						<p>If item has any fault or you received something different you saw in the items description you have rights to ask for returning the item and providing the correct one. Don't hesitate to ask for help if something is wrong.&nbsp;</p>
+						<p>If you have trouble with installing first contact we before you damage speakers or your car.</p>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-5 homeaudiolv-divider">
+						<div class="center homeaudiolv-separator" style="border-top:2px solid  #E3DFFB;width:100%;"></div>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-6 homeaudiolv-heading">
+						<h2 style="color:#201f42;direction:ltr;font-family:'Noto Serif', Georgia, serif;font-size:26px;font-weight:700;letter-spacing:normal;line-height:120%;text-align:left;margin-top:0;margin-bottom:0;"><span class="tinyMce-placeholder">Warranty</span> </h2>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="homeaudiolv-row homeaudiolv-row-16">
+			<div class="homeaudiolv-row-content">
+				<div class="homeaudiolv-col homeaudiolv-col-1 homeaudiolv-col-w12">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-paragraph">
+						<p>The product are warranted, under normal functioning conditions.<br>The warranty is not valid if:<br>• the product is damaged by incidents, installations and/or improper use, or by any other causes not depending on materials or manufacturing defects;<br>• the product is modified or tampered with by unauthorized people;<br>• its serial number has homeaudiolvn altered or cancelled.&nbsp;</p>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-2 homeaudiolv-divider">
+						<div class="center homeaudiolv-separator" style="border-top:2px solid  #E3DFFB;width:100%;"></div>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-3 homeaudiolv-heading">
+						<h2 style="color:#201f42;direction:ltr;font-family:'Noto Serif', Georgia, serif;font-size:26px;font-weight:700;letter-spacing:normal;line-height:120%;text-align:left;margin-top:0;margin-bottom:0;"><span class="tinyMce-placeholder">Who we are?</span> </h2>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="homeaudiolv-row homeaudiolv-row-17">
+			<div class="homeaudiolv-row-content">
+				<div class="homeaudiolv-col homeaudiolv-col-1 homeaudiolv-col-w6">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-image"><img alt="" class="homeaudiolv-center homeaudiolv-autowidth" src="https://unitehs.com/media/wysiwyg/ebay/EBAYLOGONEWTRY.jpg" style="max-width:695px;"></div>
+				</div>
+				<div class="homeaudiolv-col homeaudiolv-col-2 homeaudiolv-col-w6">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-heading">
+						<h3 style="color:#4f5aba;direction:ltr;font-family:'Noto Serif', Georgia, serif;font-size:40px;font-weight:700;letter-spacing:normal;line-height:120%;text-align:left;margin-top:0;margin-bottom:0;">Unitehs SIA (Ltd) </h3>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-2 homeaudiolv-paragraph">
+						<p>A <strong>car audio </strong>&amp;&nbsp;<strong>electronics store</strong> and <strong>installation studio</strong> in Riga, Latvia <strong>since 2001</strong>.<br>Fresh project <strong>- Home audio</strong> &amp; <strong>home cinema store </strong>in Riga, Latvia<strong> since 2020.<br></strong>A company on the Latvian market for <strong>over 20 years</strong>. We are <strong>official distributor</strong> (representative) in Latvia of such companies like - <strong>Focal, Gladen, Hertz, ETON, Mosconi, Audison, German-Maestro, Audio System, Dension, STP, Blackvue</strong>, and more..<br><br>In <strong>home audio</strong> we present acoustic products from <strong>well-known world manufacturers</strong>. Wide range of assortment - home cinema, Multi-Room systems, DJ equipment, audio systems for office, restaurant and other business.<br><br></p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="homeaudiolv-row homeaudiolv-row-18 homeaudiolv-mobile_hide">
+			<div class="homeaudiolv-row-content">
+				<div class="homeaudiolv-col homeaudiolv-col-1 homeaudiolv-col-w12">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-divider homeaudiolv-mobile_hide">
+						<div class="center homeaudiolv-separator" style="border-top:2px solid  #E3DFFB;width:100%;"></div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="homeaudiolv-row homeaudiolv-row-19">
+			<div class="homeaudiolv-row-content">
+				<div class="homeaudiolv-col homeaudiolv-col-1 homeaudiolv-col-w4">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-heading">
+						<h2 style="color:#201f42;direction:ltr;font-family:'Noto Serif', Georgia, serif;font-size:28px;font-weight:700;letter-spacing:normal;line-height:120%;text-align:left;margin-top:0;margin-bottom:0;"><span class="tinyMce-placeholder">Business seller information&nbsp;<br></span> </h2>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-2 homeaudiolv-heading">
+						<h2 style="color:#4f5aba;direction:ltr;font-family:'Noto Serif', Georgia, serif;font-size:32px;font-weight:700;letter-spacing:normal;line-height:120%;text-align:left;margin-top:0;margin-bottom:0;"><span class="tinyMce-placeholder">Contact us&nbsp;<br></span> </h2>
+					</div>
+				</div>
+				<div class="homeaudiolv-col homeaudiolv-col-2 homeaudiolv-col-w4">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-icons">
+						<div class="homeaudiolv-icon homeaudiolv-icon-last">
+							<div class="homeaudiolv-content">
+								<div class="homeaudiolv-icon-image"><img height="32px" src="https://unitehs.com/media/wysiwyg/ebay/presence-icon.png" width="auto"></div>
+								<div class="homeaudiolv-icon-label homeaudiolv-icon-label-right">IN PRESENCE</div>
+							</div>
+						</div>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-2 homeaudiolv-paragraph">
+						<p><strong>Ganu str. 3, Riga, LV-1010, Latvia</strong></p>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-3 homeaudiolv-paragraph">
+						<p>Feel free to visit us in Riga, Latvia. Our installation studio working time is Mon-Fri from 10AM till 7PM</p>
+					</div>
+				</div>
+				<div class="homeaudiolv-col homeaudiolv-col-3 homeaudiolv-col-w4">
+					<div class="homeaudiolv-block homeaudiolv-block-1 homeaudiolv-icons">
+						<div class="homeaudiolv-icon homeaudiolv-icon-last">
+							<div class="homeaudiolv-content">
+								<div class="homeaudiolv-icon-image"><img height="32px" src="https://unitehs.com/media/wysiwyg/ebay/online-icon.png" width="auto"></div>
+								<div class="homeaudiolv-icon-label homeaudiolv-icon-label-right">ONLINE</div>
+							</div>
+						</div>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-2 homeaudiolv-paragraph">
+						<p><strong>+371 26333820&nbsp; [EN / RU / LV]</strong></p>
+					</div>
+					<div class="homeaudiolv-block homeaudiolv-block-3 homeaudiolv-paragraph">
+						<p>Do not hesitate to contact us if you have any question by email, WhatsApp or phone call</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	
+
+
+</div>
